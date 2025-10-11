@@ -8,7 +8,7 @@
 - [Dashboard Preview](#dashboard-preview)
 
 ## Executive Summary
-The Philippine Enrollment Dashboard project was developed to support the Department of Education’s initiative to better understand nationwide enrollment trends. Traditionally, analyzing annual enrollment data required manual extraction and processing, slowing down data-driven decision-making.
+The Enrollment Dashboard project was developed to support the education stakeholders initiative to better understand nationwide enrollment trends. Traditionally, analyzing annual enrollment data required manual extraction and processing, slowing down data-driven decision-making.
 
 This project automates the entire workflow — from data ingestion to visualization — using a Pandas-based ETL pipeline and a Plotly Dash web application. Stakeholders can now seamlessly upload large CSV files (27M+ records) and instantly explore key statistics across 60,000+ schools.
 
