@@ -1,22 +1,26 @@
 # K-12 Enrollment Dashboard  
 
 ### **Table of Contents:**
-- [Project Overview](#project-overview)
-- [Data Structure](#data-structure)
+- [Executive Summary](#executive-summary)
+- [Dataset Schema](#dataset-schema)
 - [Work Highlights](#work-highlights)
 - [Technologies Used](#technologies-used)
 - [Dashboard Preview](#dashboard-preview)
 
-## Project Overview  
-With the recent change in administration, the Department of Education (DepEd) aims to gain a clearer understanding of the Philippine education system. A key factor in this effort is analyzing annual enrollment data collected through the Learner Information System.
+## Executive Summary
+The Philippine Enrollment Dashboard project was developed to support the Department of Education’s initiative to better understand nationwide enrollment trends. Traditionally, analyzing annual enrollment data required manual extraction and processing, slowing down data-driven decision-making.
 
-Currently, the system lacks a real-time dashboard, requiring manual data extraction for analysis. To enhance data-driven decision-making, this project focuses on:
+This project automates the entire workflow — from data ingestion to visualization — using a Pandas-based ETL pipeline and a Plotly Dash web application. Stakeholders can now seamlessly upload large CSV files (27M+ records) and instantly explore key statistics across 60,000+ schools.
 
-- **Cleaning and manipulating data** using Pandas in Python
-- Developing an **interactive dashboard** to visualize key enrollment statistics.
-- Implementing **geographical area and school attributes filtering** for seamless data exploration.
+The interactive dashboard enables users to:
 
-## Data Structure
+- Filter data by region, school attributes, gender, grade level, and education track
+- View real-time visualizations for deeper insights into enrollment patterns
+- liminate manual processing delays, reducing analysis time from days to minutes
+
+This end-to-end solution empowers education leaders to make timely, evidence-based decisions for strategic planning and policy development.
+
+## Dataset Schema
 Enrollment database structure as seen below consists of 67 columns with a total row count of 60,172 records.
 
 ⚠️ **Privacy Notice**: Due to data privacy policies, the enrollment dataset used is confidential and not available for public distribution.
