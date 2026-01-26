@@ -54,7 +54,7 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 
 #### Plotly-Dash Dashboard Preview  
 
-![alt text](<Dashboard P1.jpeg>)
-![alt text](<Dashboard P2.jpeg>)
+![alt text](dashboard_p1.jpeg)
+![alt text](dashboard_p2.jpeg)
 
 *See Plotly-Dash dashboard [here](dashboard_script.py) or [here](https://colab.research.google.com/drive/1eInwSKU5U3cEhUWB2QCnxyKeMdwsA62G?usp=sharing).*
