@@ -4,7 +4,6 @@
 - [Executive Summary](#executive-summary)
 - [Dataset Schema](#dataset-schema)
 - [Work Highlights](#work-highlights)
-- [Technologies Used](#technologies-used)
 - [Dashboard Preview](#dashboard-preview)
 
 ## Executive Summary
@@ -52,6 +51,7 @@ Enrollment database structure as seen below consists of 67 columns with a total 
   - Quickly explore and analyze enrollment trends
   - Apply **filters** for education program and policy planning
 
+## Dashboard Preview
 #### Plotly-Dash Dashboard Preview  
 
 ![alt text](dashboard_p1.jpeg)
