@@ -16,7 +16,7 @@ The interactive dashboard enables users to:
 
 - Filter data by region, school attributes, gender, grade level, and education track
 - View real-time visualizations for deeper insights into enrollment patterns
-- liminate manual processing delays, reducing analysis time from days to minutes
+- Eliminate manual processing delays, reducing analysis time from days to minutes
 
 This end-to-end solution empowers education leaders to make timely, evidence-based decisions for strategic planning and policy development.
 
@@ -54,11 +54,7 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 
 #### Plotly-Dash Dashboard Preview  
 
-![alt text](Plotly-Dash_Dashboard.png)
+![alt text](<Dashboard P1.jpeg>)
+![alt text](<Dashboard P2.jpeg>)
 
-*See Plotly-Dash dashboard [here](Enrollment_Plotly-Dash_Script.py) or [here](https://colab.research.google.com/drive/1eInwSKU5U3cEhUWB2QCnxyKeMdwsA62G?usp=sharing).*
-
-#### Tableau Dashboard Preview
-![alt text](Tableau_Dashboard.png)
-
-*See Tableau dashboard [here](https://public.tableau.com/views/try_17425717667680/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).*
+*See Plotly-Dash dashboard [here](script.py) or [here](https://colab.research.google.com/drive/1eInwSKU5U3cEhUWB2QCnxyKeMdwsA62G?usp=sharing).*
