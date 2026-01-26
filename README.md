@@ -25,7 +25,7 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 
 ⚠️ **Privacy Notice**: Due to data privacy policies, the enrollment dataset used is confidential and not available for public distribution.
 
-![alt text](Enrollment_ERD.png)
+![alt text](erd.png)
 
 ## Work Highlights 
 
@@ -42,7 +42,7 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 - Reshaped the dataset from **wide to long format** for better analysis  
 - Exported data with special character handling to prevent encoding issues
 
-*See data cleaning details [here](data_cleaning_tableau-dashboarding.ipynb).*
+*See data cleaning details [here](data__cleaning_sample.ipynb).*
 
 ### Data Verification *(Excel)*
 - Utilized pivot tables and slicers in Excel to cross-check data computations used in Plotly Dash and Tableau.
