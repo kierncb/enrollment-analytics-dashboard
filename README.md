@@ -44,17 +44,14 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 *See data cleaning details [here](data__cleaning_sample.ipynb).*
 
 ### Data Verification *(Excel)*
-- Utilized pivot tables and slicers in Excel to cross-check data computations used in Plotly Dash and Tableau.
+- Utilized pivot tables and slicers in Excel to cross-check data computations used in Plotly Dash.
 
-### Dashboard Development *(Plotly-Dash and Tableau)*
+### Dashboard Development *(Plotly-Dash)*
 - Built an **interactive dashboard** to allow DepEd personnel to:  
   - Quickly explore and analyze enrollment trends
   - Apply **filters** for education program and policy planning
 
 ## Dashboard Preview
-#### Plotly-Dash Dashboard Preview  
 
 ![alt text](dashboard_p1.jpeg)
 ![alt text](dashboard_p2.jpeg)
-
-*See Plotly-Dash dashboard [here](dashboard_script.py) or [here](https://colab.research.google.com/drive/1eInwSKU5U3cEhUWB2QCnxyKeMdwsA62G?usp=sharing).*
