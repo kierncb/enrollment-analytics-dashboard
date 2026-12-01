@@ -55,3 +55,4 @@ Enrollment database structure as seen below consists of 67 columns with a total 
 
 ![alt text](dashboard_p1.jpeg)
 ![alt text](dashboard_p2.jpeg)
+![alt text](dashboard-tableau-ver.png)
